@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedido de Compra</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="titulo">ADSTech</h1>
+
+<div class="container">
+
+  <div class="campo">
+    <input placeholder="Nome da Empresa" id="empresa">
+  </div>
+
+  <div class="campo">
+    <input type="date" id="data">
+  </div>
+
+  
+
+  <h3>Itens</h3>
+
+  <div id="inputs">
+    <!-- 8 itens -->
+    <div class="item">
+      <input placeholder="Item 1" id="item1">
+      <input placeholder="Qtd" id="qtd1" type="number">
+      <input placeholder="Valor" id="valor1" type="number">
+    </div>
+
+    <div class="item">
+      <input placeholder="Item 2" id="item2">
+      <input placeholder="Qtd" id="qtd2" type="number">
+      <input placeholder="Valor" id="valor2" type="number">
+    </div>
+
+    <div class="item">
+      <input placeholder="Item 3" id="item3">
+      <input placeholder="Qtd" id="qtd3" type="number">
+      <input placeholder="Valor" id="valor3" type="number">
+    </div>
+
+    <div class="item">
+      <input placeholder="Item 4" id="item4">
+      <input placeholder="Qtd" id="qtd4" type="number">
+      <input placeholder="Valor" id="valor4" type="number">
+    </div>
+
+    <div class="item">
+      <input placeholder="Item 5" id="item5">
+      <input placeholder="Qtd" id="qtd5" type="number">
+      <input placeholder="Valor" id="valor5" type="number">
+    </div>
+
+    <div class="item">
+      <input placeholder="Item 6" id="item6">
+      <input placeholder="Qtd" id="qtd6" type="number">
+      <input placeholder="Valor" id="valor6" type="number">
+    </div>
+
+    <div class="item">
+      <input placeholder="Item 7" id="item7">
+      <input placeholder="Qtd" id="qtd7" type="number">
+      <input placeholder="Valor" id="valor7" type="number">
+    </div>
+
+    <div class="item">
+      <input placeholder="Item 8" id="item8">
+      <input placeholder="Qtd" id="qtd8" type="number">
+      <input placeholder="Valor" id="valor8" type="number">
+    </div>
+  </div>
+
+  <div class="campo">
+    <textarea placeholder="Observações" id="obs"></textarea>
+  </div>
+
+  <div class="campo">
+    <input placeholder="Nome do Solicitante" id="solicitante">
+  </div>
+
+  <div class="campo">
+    <input placeholder="Nome do Aprovador" id="aprovador">
+  </div>
+
+  <div class="botoes">
+    <button onclick="gerar()">Gerar</button>
+    <button onclick="gerar(true)">Gerar PDF</button>
+    <button onclick="gerar(false, true)">Imprimir</button>
+  </div>
+
+</div>
+
+<div class="tabela">
+  
+<!-- RELATÓRIO -->
+<div id="relatorio">
+  <h1 id="rEmpresa" style="text-align:center;"></h1>
+  <p><strong>Data:</strong> <span id="rData"></span></p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Qtd</th>
+        <th>Valor Unit.</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody id="tabelaItens"></tbody>
+  </table>
+
+  <h3>Total Geral: <span id="totalGeral"></span></h3>
+
+  <p><strong>Observações:</strong> <span id="rObs"></span></p>
+
+  <div class="assinaturas">
+    <div class="assinatura">
+      <p>_________________________</p>
+      <span id="rSolicitante">Solicitante</span>
+    </div>
+
+    <div class="assinatura">
+      <p>_________________________</p>
+      <span id="rAprovador">Aprovador</span>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
